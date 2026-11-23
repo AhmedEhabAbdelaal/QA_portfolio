@@ -27,7 +27,7 @@ maybe with the help of tools (static analysis)
 
 - static testing can be applied in both verification and validation
 
-- static analysis can identify problems prior to dynamic testing while taking less effort since no test cases is typically used.
+- static analysis can identify problems prior to dynamic testing while  often taking less effort since no test cases are required and tools is typically used.
 
 - static analysis is often included within CI frameworks
 
@@ -93,14 +93,22 @@ maybe with the help of tools (static analysis)
 
     - individual review: every reviewer performs an individual review to asses the quality of the work product under review to identify (anomalies, recommendations and questions) using one or more reviewing technique such as (checklist-based reviewing, scenario-based reviewing, etc..)
 
-    - communication and analysis: the found anomalies are not necessarily a defect but in order to take action they should be analyzed and discussed in order to take the proper action. A follow-up review must be held in order to complete the final action for these anomalies and in order for the review process to be complete 
+    - communication and analysis: the found anomalies are not necessarily a defect but in order to take action they should be analyzed and discussed in order to take the proper action. A follow-up review should be held in order to complete the final action for these anomalies and in order for the review process to be complete 
 
     - fixing and reporting: for every defect, a defect report is created so that the corrective actions can be followed up until the exit criteria is reached so the work product maybe accepted 
 
 ## Roles and Responsibilities in Reviews
 - manager: decides what to be reviewed and provide the needed resources
+
 - author: creates and fixes the product under review
-- moderator: ensures the running of review meetings and time management
+
+- moderator(facilitator): ensures the running of review meetings and time management
+
+- scribe: collects anomalies from reviewers and records review information
+
+- reviewer: performs review it may be done by someone who's working on the project or a subject matter expert or any other stakeholder
+
+- review leader: takes overall responsibility
 
 
 
@@ -113,9 +121,9 @@ maybe with the help of tools (static analysis)
 - types of reviews:
     - informal review: from its name, it doesn't require a defined process it just targets the finding of anomalies 
 
-    - walkthrough: done by the author in order to evaluate the work product and gain the required knowledge and confidence about the work product and to educate the reviewers
+    - walkthrough: led by the author in order to evaluate the work product and gain the required knowledge and confidence about the work product and to educate the reviewers
 
-    - technical review: done by technically able reviewer 
+    - technical review: done by technically able reviewer that is led by a moderator, it's done to make decisions regarding the technical problem and also detect anomalies  
 
     - inspection: most formal type of reviews the full complete review process is executed. finding the maximum number of anomalies is the main objective of this review type 
 
@@ -141,3 +149,33 @@ maybe with the help of tools (static analysis)
 
 
 
+## Mock Questions on Ch3
+
+1. B
+2. C -->
+3. B
+4. C
+5. B
+6. C
+7. B
+8. B
+9. B
+10. B
+11. B
+12. D
+13. A -->
+14. A
+15. B
+16. A
+17. A
+18. A
+19. B
+20. A
+
+Mock exam grade : 18/20
+
+## My mistakes 
+
+2. D is correct, i chose C because i mixed between technical and inspection review types
+
+13. B is correct, i chose A because i mixed between the moderator and author 
