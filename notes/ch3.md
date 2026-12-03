@@ -33,7 +33,7 @@ maybe with the help of tools (static analysis)
 
 - while static analysis is used to detect specific code defects it is also used to evaluate maintainability and security. 
 
-- spelling checkers and readability tolls are used along with other tools of static analysis tools
+- spelling checkers and readability tools are used along with other tools of static analysis tools
 
 ## Work Products Examinable by Static Testing
 
@@ -89,9 +89,9 @@ maybe with the help of tools (static analysis)
 - review process activities:
     - planning: defining the review scope, what quality characteristics to be evaluated , areas to focus on, exit criteria and timeframe for the review.
 
-    - review initiation: it's goal is to make sure everything and everyone involved is prepared to start the review and has full access to the work product under review 
+    - review initiation: its goal is to make sure everything and everyone involved is prepared to start the review and has full access to the work product under review 
 
-    - individual review: every reviewer performs an individual review to asses the quality of the work product under review to identify (anomalies, recommendations and questions) using one or more reviewing technique such as (checklist-based reviewing, scenario-based reviewing, etc..)
+    - individual review: every reviewer performs an individual review to assess the quality of the work product under review to identify (anomalies, recommendations and questions) using one or more reviewing technique such as (checklist-based reviewing, scenario-based reviewing, etc..)
 
     - communication and analysis: the found anomalies are not necessarily a defect but in order to take action they should be analyzed and discussed in order to take the proper action. A follow-up review should be held in order to complete the final action for these anomalies and in order for the review process to be complete 
 
@@ -114,7 +114,7 @@ maybe with the help of tools (static analysis)
 
 ## Review types 
 
-- review types ranging from informal review to formal reviews. it depends on on the SDLC and the maturity of the development process, complexity of the work product .
+- review types ranging from informal review to formal reviews. it depends on the SDLC and the maturity of the development process, complexity of the work product .
 
 - selecting the right review type doesn't depend only on the objective but also the available resources, project needs, business domain and company culture
 
