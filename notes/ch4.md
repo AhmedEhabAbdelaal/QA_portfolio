@@ -67,15 +67,14 @@
     - types of BVA:
         1. 2-value BVA: it test the boundary and its next neighbor in the other partition
             - the age field example:
-                - below 18 --> the BVA test will be on 17 and 18 
-                - between 18 and 60 --> no boundary 
-                - above 60 --> the BVA test will be on 60 and 61
+                - Lower edge (18):  17, 18 
+                - Upper edge (60):  60, 61
 
         2. 3-value BVA: it test the boundary and both neighbors, this type is more aggressive and can find more bugs than 2-value BVA
             - the age field example:
-                - below 18 --> the BVA test will be on 17 and 18 and 19
-                - between 18 and 60 --> no boundary 
-                - above 60 --> the BVA test will be on 60 and 59 and 61  
+                - Lower edge (18): 17, 18, 19
+                - Upper edge (60): 59, 60, 61
+
             * As shown 2 values fall inside the same partition and one on the next
         * Example of why 3-value BVA is better than 2-value BVA:
             - Imagine the developer wrote the upper limit wrongly as age == 60 instead of age <= 60:
@@ -94,8 +93,8 @@
 |---|---|---|---|---|
 | 17 | too young | invalid | yes | rejected |
 | 18 | allowed | valid | yes | accepted |
-| 19 | allowed | valid | yes | accepted |
-| 59 | allowed | valid | yes | accepted |
+| 19 | allowed | valid | no | accepted |
+| 59 | allowed | valid | no | accepted |
 | 60 | allowed | valid | yes | accepted |
 | 61 | too old | invalid | yes | rejected |
 | empty | not a number | invalid | no | rejected |
@@ -104,19 +103,21 @@
 
 
 ## The Discount Example 
-- buy 1 item same price, buy 2 items 10% sale, buy 4 items 25% sale or buy 8<=items 40% sale :
+- buy 1 item same price, buy 2 items 10% sale, buy 4 items 25% sale or buy 8 or more 40% sale :
 * the numbers of items in the gap fall under the previous discount
-* 
 
 | items | Partition | Valid or invalid | Boundary? | Expected result |
 |---|---|---|---|---|
 | 0 | invalid | invalid | yes | rejected |
-| 1 | 0% discount | valid | yes | accepted |
-| 2 | 10% discount | valid | yes | accepted |
-| 3 | 10% discount | valid | yes | accepted |
-| 4 | 25% discount | valid | yes | accepted |
-| 5 | 25% discount | valid | no | accepted |
-| 6 | 25% discount | valid | no | accepted |
-| 7 | 25% discount | valid | yes | accepted |
-| 8 | 40% discount | valid | yes | accepted |
-| 8< | 40% discount | valid | no | accepted |
+| decimal| invalid | invalid | no | rejected |
+| text| invalid | invalid | no | rejected |
+| empty| invalid | invalid | no | rejected |
+| 1 | 0% discount | valid | yes | same price |
+| 2 | 10% discount | valid | yes | 0.9 * price |
+| 3 | 10% discount | valid | yes | 0.9 * price |
+| 4 | 25% discount | valid | yes | 0.75 * price |
+| 5 | 25% discount | valid | no | 0.75 * price |
+| 6 | 25% discount | valid | no | 0.75 * price |
+| 7 | 25% discount | valid | yes | 0.75 * price |
+| 8 | 40% discount | valid | yes | 0.6 * price |
+| more than 8 | 40% discount | valid | no | 0.6 * price |

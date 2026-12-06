@@ -49,17 +49,19 @@
 - EP (equivalence partitioning) Usage Example:
     1. Checkout 
         - First/Last name partitions: only chars acceptable
-            1. chars --> valid --> accepted
+            1. letters --> valid --> accepted
             2. numbers +ve/-ve --> invalid --> rejected
-            4. special chars --> invalid --> rejected
-            5. empty --> invalid --> rejected
+            3. special chars --> invalid --> rejected (assumption)
+            4. empty --> invalid --> rejected
+            5. letters + numbers --> invalid --> rejected
 
         - Zip/Postal Code partitions: only +ve numbers acceptable
-            1. chars --> invalid --> rejected
+            1. letters --> invalid --> rejected
             2. numbers +ve --> valid --> accepted
             3. numbers -ve --> invalid --> rejected
             4. special chars --> invalid --> rejected
             5. empty --> invalid --> rejected
+            6. letters + numbers --> invalid --> rejected
 
 - BVA (Boundary Value Analysis) Usage Example:
     - number of items in cart assuming checkout should be allowed only with 1 to 6 items:
