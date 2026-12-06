@@ -14,8 +14,6 @@
 
 7. when resetting the app state the cart number tag is gone but the selected items are still selected 
 
-
-
 ## Odd features as problem_user
 
 1. the photos of the items are all the same thing
@@ -46,3 +44,27 @@
 13. from the cart some items is removable and some are'nt 
 
 
+## Chapter 4 
+
+- EP (equivalence partitioning) Usage Example:
+    1. Checkout 
+        - First/Last name partitions: only chars acceptable
+            1. chars --> valid --> accepted
+            2. numbers +ve/-ve --> invalid --> rejected
+            4. special chars --> invalid --> rejected
+            5. empty --> invalid --> rejected
+
+        - Zip/Postal Code partitions: only +ve numbers acceptable
+            1. chars --> invalid --> rejected
+            2. numbers +ve --> valid --> accepted
+            3. numbers -ve --> invalid --> rejected
+            4. special chars --> invalid --> rejected
+            5. empty --> invalid --> rejected
+
+- BVA (Boundary Value Analysis) Usage Example:
+    - number of items in cart assuming checkout should be allowed only with 1 to 6 items:
+        * since that 3 partitions is required to test this then there are 2 boundaries to test
+
+        1. checking 1 and its both neighbors 0 and 2 only 0 refused
+        2. checking 6 and its both neighbors 5 ans 7 only 7 refused
+            
