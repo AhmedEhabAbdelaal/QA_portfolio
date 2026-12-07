@@ -85,6 +85,66 @@
     - EP checks the obvious conditions (like age field between 18 to 60)
     - BVA checks the joints where the conditions meet 
 
+3. State Transition Testing:
+    - this testing technique focus on how the SW behaves between states and their transitions 
+    - words that define this technique:
+        1. State: the current situation of the system
+        
+        2. Event: something the user did(an entry)
+        
+        3. Transition: The movement between transition based on an event
+
+        4. Action: What the system does along this transition
+
+        5. State Diagram: a diagram that models the system's behavior and shows all possible states and transitions
+
+        6. State table: equivalent to state diagram, rows represent states, columns represent events and table entries represent transitions.
+
+
+
+
+    - types of coverage criteria in state transition testing:
+        1. All states coverage:
+            - to get 100% coverage all states must be exercised
+            - coverage measuring: num of exercised states over total num of states
+
+        2. Valid transition coverage (0-switch coverage):
+            - valid transition a transition that exist in the system flow
+            - coverage measuring: num of exercised valid transitions over total num of valid transitions
+
+        3. invalid transition:
+            - invalid transition a transition that is not allowed by the system flow (a defect)
+        
+        4. all transitions coverage:
+            -  test cases must exercise all the valid transitions and attempt to execute invalid transitions. 
+            - coverage measuring: num of exercised valid + invalid transitions over total num of valid + invalid transitions
+        
+    * all state coverage is weaker than all transitions coverage because transitions automatically visit every state but defects hides in the transitions 
+    * number of transitions > states
+    * order of strength All transitions > valid transitions > all states.
+    * at all states fewer tests, but weaker checking 
+
+4. Decision Table Testing:
+    - it is used  for testing the implementation of requirements that specify how different combinations of conditions result in different outcomes.
+    
+    - a decision table is organized as follows:
+        - rows: represent the conditions and the resulting actions
+        - columns: represent the rule 
+
+    - Decision Table Testing is powerful in providing systematic approach to see all the combination of conditions and their outcome but all the combinations can be time consuming so a minimized decision table or a risk-based approach may be used. 
+
+    - Example (login):
+
+| Condition | R1 | R2 | R3 | R4 |
+|---|---|---|---|---|
+| C1 Username entered | F | T | T | T |
+| C2 Password entered | - | F | T | T |
+| C3 Credentials match | - | - | F | T |
+| C4 Locked-out user | - | - | - | F |
+| Result | Username is required | Password is required | Do not match | Product list opens |
+        
+        
+
 
 ## Practice 
 - Age field 18 to 60 using 3-value BVA :
