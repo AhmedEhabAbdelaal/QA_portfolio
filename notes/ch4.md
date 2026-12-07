@@ -111,21 +111,24 @@
         2. Valid transition coverage (0-switch coverage):
             - valid transition a transition that exist in the system flow
             - coverage measuring: num of exercised valid transitions over total num of valid transitions
-
-        3. invalid transition:
-            - invalid transition a transition that is not allowed by the system flow (a defect)
         
-        4. all transitions coverage:
+        3. all transitions coverage:
             -  test cases must exercise all the valid transitions and attempt to execute invalid transitions. 
             - coverage measuring: num of exercised valid + invalid transitions over total num of valid + invalid transitions
-        
+    
+    * invalid transition a transition that is not allowed by the system flow     
+
     * all state coverage is weaker than all transitions coverage because transitions automatically visit every state but defects hides in the transitions 
+
     * number of transitions > states
+
     * order of strength All transitions > valid transitions > all states.
+    
     * at all states fewer tests, but weaker checking 
 
 4. Decision Table Testing:
     - it is used  for testing the implementation of requirements that specify how different combinations of conditions result in different outcomes.
+    - The coverage is measured by number of rules tested divided by the total rules
     
     - a decision table is organized as follows:
         - rows: represent the conditions and the resulting actions
@@ -135,13 +138,13 @@
 
     - Example (login):
 
-| Condition | R1 | R2 | R3 | R4 |
-|---|---|---|---|---|
-| C1 Username entered | F | T | T | T |
-| C2 Password entered | - | F | T | T |
-| C3 Credentials match | - | - | F | T |
-| C4 Locked-out user | - | - | - | F |
-| Result | Username is required | Password is required | Do not match | Product list opens |
+| Condition | R1 | R2 | R3 | R4 | R5 |
+|---|---|---|---|---|---|
+| C1 Username entered | F | T | T | T |T|
+| C2 Password entered | - | F | T | T |T|
+| C3 Credentials match | - | - | F | T |T|
+| C4 Locked-out user | - | - | - | F |T|
+| Result | Username is required | Password is required | Do not match | Product list opens |Locked-out user|
         
         
 
