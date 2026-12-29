@@ -1,7 +1,8 @@
-* logged in as standard_user, Chrome browser, 29/11/2026
+* logged in as standard_user, Chrome browser, 29/12/2026
 
 # Test Cases Run Results
 | Test Case ID |Result|Notes|
+|---|---|---|
 |TC-01|Pass|N/A|
 |TC-02|Pass|N/A|
 |TC-03|Pass|N/A|
@@ -16,12 +17,12 @@
 |TC-12|Pass|N/A|
 |TC-13|Pass|N/A|
 |TC-14|Fail|Epic sadface: You can only access '/checkout-step-two.html' when you are logged in.|
-|TC-15|Fail|Proceeded to Cart when it shouldn't and give an error msg|
-|TC-16|Fail|Proceeded to Cart when it shouldn't and give an error msg|
-|TC-17|Fail|Proceeded to Cart when it shouldn't and give an error msg|
-|TC-18|Fail|Proceeded to Cart when it shouldn't and give an error msg|
-|TC-19|Fail|Proceeded to Cart when it shouldn't and give an error msg|
-|TC-20|Fail|Proceeded to Cart when it shouldn't and give an error msg|
+|TC-15|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
+|TC-16|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
+|TC-17|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
+|TC-18|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
+|TC-19|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
+|TC-20|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
 |TC-21|Pass|N/A|
 |TC-22|Pass|N/A|
 |TC-23|Pass|N/A|
