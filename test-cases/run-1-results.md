@@ -20,7 +20,6 @@
 |TC-11|Pass|N/A|
 |TC-12|Pass|N/A|
 |TC-13|Pass|N/A|
-|TC-14|Fail|Epic sadface: You can only access '/checkout-step-two.html' when you are logged in.|
 |TC-14|Pass (rerun)|First run failed: logged out because the session expired 10 minutes after login.|
 |TC-15|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
 |TC-16|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|

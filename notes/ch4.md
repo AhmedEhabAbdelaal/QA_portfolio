@@ -145,9 +145,46 @@
 | C3 Credentials match | - | - | F | T |T|
 | C4 Locked-out user | - | - | - | F |T|
 | Result | Username is required | Password is required | Do not match | Product list opens |Locked-out user|
-        
-        
 
+## White-box Test Technique 
+* white-box strength is in the full access over the software implementation therefore the detection of defects is easier even if the software specification is vague, outdated or incomplete.
+* White-box testing doesn't mean "Code-based testing",it's "structure-based testing" (where the code is a part of this structure)
+* This technique is popular and simple to use, the focus of this part is statement testing and branch testing.
+* API testing is considered a white-box testing (higher test levels)
+* Neuron coverage in neural network testing (coverage not related to code)     
+
+1. Statement Testing: (did every line run?)
+    - it's a white-box testing technique where the tests are designed to run the lines of code, and measure how many have run at least once.
+    - Statement coverage = statements executed by the tests / total statements
+    - It does not check every decision outcome, so 100% statement coverage can still miss the False path of an if with no else, which may lead to hidden or undetected defect.
+
+2. Branch Testing:(did every branch run?)
+    - it's a white-box testing technique where the tests are designed to run the branches of code, and measure how many have run at least once.
+
+    - 100% branch coverage means 100% statement coverage but not vice-versa.
+
+    - while 100% branch coverage is great but it doesn't mean that the code is defect free, some outputs depends on branches / decisions that build up together affecting the final outcome.
+
+    - Coverage is measured as the number of branches exercised by the test cases divided by the total number of branches.
+
+3. Experience-Based Test Techniques:
+    1. Error guessing:
+        * It's a technique that depends on the tester's knowledge and it's used to anticipate the occurrence of errors,defects and failures.
+
+        * errors, defects, and failures may be related to input, output, computation, Logic, interface or data.
+
+        * based on the experience and the knowledge of the tester and how the application worked in the past , a list of possible errors, defects and failures is made .
+
+    2. Exploratory Testing:
+        * it's a technique where the test design, execution and evaluation take place in parallel with learning the test object itself.
+
+        * it's most useful when there is a time pressure on testing.
+
+        * This technique will be more effective if the tester is experienced.
+    
+    3. Checklist-Based Testing:
+        * This technique based on a checklist that is built based on experience, knowledge about the user's important parts or understanding of how and why this software fails, and accordingly the test design, implementation and execution take place.
+        
 
 ## Practice 
 - Age field 18 to 60 using 3-value BVA :
