@@ -1,5 +1,9 @@
 * logged in as standard_user, Chrome browser, 29/12/2026
 
+* Question for the product owner: the session ends 10 minutes after login, even while the user is active. A user in the middle of checkout is sent to the login page. Is this intended, or should activity extend the session?
+    - Steps: 1. Log in as standard_user. 2. Add a product and keep using the site for more than 10 minutes. 3. Click Continue on the checkout form.
+
+    - Actual: login page with "You can only access '/checkout-step-two.html' when you are logged in."
 # Test Cases Run Results
 | Test Case ID |Result|Notes|
 |---|---|---|
@@ -17,6 +21,7 @@
 |TC-12|Pass|N/A|
 |TC-13|Pass|N/A|
 |TC-14|Fail|Epic sadface: You can only access '/checkout-step-two.html' when you are logged in.|
+|TC-14|Pass (rerun)|First run failed: logged out because the session expired 10 minutes after login.|
 |TC-15|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
 |TC-16|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
 |TC-17|Fail|Proceeded to Cart when it shouldn't and give an error msg "against assumption"|
