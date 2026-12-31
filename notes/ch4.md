@@ -184,6 +184,31 @@
     
     3. Checklist-Based Testing:
         * This technique based on a checklist that is built based on experience, knowledge about the user's important parts or understanding of how and why this software fails, and accordingly the test design, implementation and execution take place.
+    
+    4. Collaboration-based test approach:
+        1. Collaborative User Story Writing:
+            * A user story represents a feature that will be valuable to either a user purchaser of a system or software. User stories have three critical aspects called the "3 C's":
+                * Card: short description of a user story
+                * Conversation: explains how the software/system will be used (can be a documentation or verbal explanation)
+                * Confirmation: the acceptance criteria 
+            
+            * User story format: 
+                1. define the role
+                2. explain the goal needed to accomplish 
+                3. explain the resulting value for this role
+                4. followed by acceptance criteria 
+            
+            * Collaborative authorship of the user story can use techniques such as brainstorming and mind mapping, this allows the team to obtain shared vision of the goal needed to reach by taking into consideration: business, development and testing.
+        
+        2. Acceptance Criteria:
+            * it's the state of a user story that when met then it's accepted by stakeholders
+            
+            * ways to write acceptance criteria:
+                - scenario-oriented (Given/When/then format)
+                - Rule-oriented (e.g., bullet point verification list)
+        
+        3. Acceptance Test-driven Development (ATDD)
+            * test cases are created before the implementation of the user story. The test cases are created by the team members with different point of views such as: Customers, developers and testers. Acceptance criteria is discussed and set by the team members. Positive testing is done first to make sure the behavior is correct then negative testing take place, after that non-functional quality should be covered.
         
 
 ## Practice 
